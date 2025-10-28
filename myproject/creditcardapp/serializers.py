@@ -2,6 +2,7 @@ from rest_framework import serializers
 from .models import Customer
 import math
 
+# TODO: Refactor this code for better performance
 
 class CustomerRegisterSerializer(serializers.ModelSerializer):
     class Meta:
